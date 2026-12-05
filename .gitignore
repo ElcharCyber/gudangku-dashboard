@@ -1,0 +1,18 @@
+node_modules
+
+# Next.js
+.next/
+out/
+build/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
